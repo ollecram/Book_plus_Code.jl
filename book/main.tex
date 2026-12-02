@@ -1,0 +1,44 @@
+\documentclass[11pt,a4paper,oneside]{book}
+
+% --- Codifica e Lingua ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+
+% --- Julia code ---
+%<< \usepackage{jlcode}
+
+
+% --- Matematica e Fisica ---
+\usepackage{amsmath, amssymb, amsthm}
+%<< \usepackage{siunitx} % Fondamentale per le unità di misura in fisica (es. \qty{9.81}{m/s^2})
+
+% --- Immagini e Link ---
+\usepackage{graphicx}
+\graphicspath{{figures/}} % Cerca le immagini automaticamente in ./figures/
+\usepackage[colorlinks=true, linkcolor=blue, urlcolor=blue]{hyperref}
+
+% --- Colorazione Sintassi Julia ---
+% Usa il tema chiaro (default) per una stampa leggibile
+%<< \usepackage[theme=default]{jlcode}
+
+% --- Metadati Libro ---
+\title{Matematica e Fisica \\ Giocando con Julia}
+\author{Marcello Vitaletti}
+\date{\today}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+\tableofcontents
+
+\mainmatter
+
+\include{Prefazione.tex}
+%\include{Capitolo_01.tex}
+%\include{Capitolo_02.tex}
+%\include{Capitolo_03.tex}
+
+\end{document}
+
