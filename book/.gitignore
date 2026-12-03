@@ -1,4 +1,5 @@
-# Copied from https://github.com/github/gitignore/blob/main/Java.gitignore [Dec 1, 2026]
+# Copied from https://github.com/github/gitignore/blob/main/TeX.gitignore [Dec 1, 2026]
+# Uncommented *.pdf at line 25
 
 ## Core latex/pdflatex auxiliary files:
 *.aux
@@ -21,7 +22,7 @@
 # these rules might exclude image files for figures etc.
 # *.ps
 # *.eps
-# *.pdf
+*.pdf
 
 ## Generated if empty string is given at "Please type another file name for output:"
 .pdf
