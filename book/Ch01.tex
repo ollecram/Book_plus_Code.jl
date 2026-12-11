@@ -41,7 +41,7 @@ Diciamo che un insieme è \tbi{finito} se ciascuno dei suoi \tit{elementi} può 
 
 Iniziamo considerando la lista finita di \tbi{simboli} (o \tit{cifre}) $$\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}$$  
 ove il simbolo $0$ \tit{denota} l'elemento \tit{zero}  dell'insieme $\N$ (in notazione compatta: $0 \in \N$). 
-Come ci hanno insegnato, una di queste cifre, presa individualmente,  costituisce la \tit{rappresentazione}, nel \tbi{sistema decimale}, di tanti numeri interi quante sono le dita delle nostre mani. Un intero comunque \tit{grande}, può essere rappresentato nel sistema decimale purché si utilizzi una successione abbastanza lunga di queste cifre. Poiché \tbi{non vi è alcun limite} al numero di cifre utilizzabili, diciamo che l'insieme $\N$ è infinito. Con gli stessi principi tutti gli interi possono essere rappresentati facendo uso di \tbi{due} soli  simboli\footnote{Una notazione basata su un \tbi{unico} simbolo sarebbe ovviamente troppo primitiva.}: $0$ e $1$. Questa scelta definisce il sistema di rappresentazione \tit{binario}. Ecco come si rappresentano, in \tit{notazione binaria}, gli interi da $0$ a $64 = 2^{6}$: 
+Come ci hanno insegnato, una di queste cifre, presa individualmente,  costituisce la \tit{rappresentazione}, nel \tbi{sistema decimale}, di tanti numeri interi quante sono le dita delle nostre mani. Un intero comunque \tit{grande} può essere rappresentato nel sistema decimale purché si utilizzi una successione abbastanza lunga di queste cifre. Poiché \tbi{non vi è alcun limite} al numero di cifre utilizzabili, diciamo che l'insieme $\N$ è infinito. Con gli stessi principi tutti gli interi possono essere rappresentati facendo uso di \tbi{due} soli  simboli\footnote{Una notazione basata su un \tbi{unico} simbolo sarebbe ovviamente troppo primitiva.}: $0$ e $1$. Questa scelta definisce il sistema di rappresentazione \tit{binario}. Ecco come si rappresentano, in \tit{notazione binaria}, gli interi da $0$ a $64 = 2^{6}$: 
 \begin{itemize}
 \item        0,      1;     
 \item       10,     11;    
@@ -101,17 +101,25 @@ Le forme che può prendere una \tit{proposizione} sono oggetto della \tbi{Logica
 
 L'attrezzatura logica fin qui esposta -- proposizioni elementari combinate al bisogno con \tbi{connettivi logici} -- non è sufficiente. Una \tit{base} adeguata per la formulazione e la comunicazione della matematica richiede due ulteriori \quotes{\tit{mezzi}} che sono trattati dalla cosiddetta \tbi{Logica dei Predicati}:
 \begin{itemize}
-\item Un simbolo ($\exists$) con cui trasformare una \tit{proposizione} $P(x)$ nella variabile $x$ nel \tbi{predicato}
+\item Un simbolo ($\exists$) per trasformare la \tit{proposizione} $P(x)$ nel \tbi{predicato}
 $$\exists \bar{x} \in S \mid P(\bar{x}):$$
 \quotes{\tbi{Esiste} in $S$ un elemento $\bar{x}$ per cui la proposizione $P$ è \tbi{vera}.}  
-\item Un simbolo ($\forall$)  con cui trasformare una \tit{proposizione} $P(x)$ nella variabile $x$ nel \tbi{predicato}
+\item Un simbolo ($\forall$)  per trasformare la \tit{proposizione} $P(x)$ nel \tbi{predicato}
 $$\forall \bar{x} \in S; P(\bar{x}):$$
 \quotes{\tbi{Per ogni} elemento $\bar{x}$ in $S$ la proposizione $P$ è \tbi{vera}.}
 \end{itemize}
     
-Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}) che ricevono 2 numeri interi e ne producono un terzo. 
+Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}), che \tit{operano} quindi su 2 numeri in $\N$ per produrre come risultato un terzo elemento di $\N$. In particolare, sarà evidente che ogni intero positivo può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. Tuttavia le \quotes{\tit{operazoni}} definite su un insieme sono un caso particolare del più fondamentale concetto di \tbi{funzione}. Riprenderemo quindi il tema delle operazioni, dopo quello delle funzioni.     
 
 
+
+\section{Funzioni}
+
+
+\section{TBD}
+
+
+Cominciamo il nostro studio degli interi concentrandoci sugli interi \tbi{positivi}, cioè quelli contenuti nel sottoinsieme di $\N$ da cui lo $0$ è stato escluso. Indicheremo l'insieme degli interi positivi con il simbolo $\N^+$.        
 
 % Problema della denotazione degli elementi in insieme infiniti
 % Operazione di somma
@@ -123,9 +131,4 @@ Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza
 % Elementi inversi rispetto all'operazione di somma >> numeri negativi 
 % Elementi inversi rispetto all'operazione di moltiplicazione >> frazioni apparenti
  
-E' quindi evidente che ogni intero positivo può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. 
-
-Cominciamo il nostro studio degli interi concentrandoci sugli interi \tbi{positivi}, cioè quelli contenuti nel sottoinsieme di $\N$ da cui lo $0$ è stato escluso. Indicheremo l'insieme degli interi positivi con il simbolo $\N^+$.        
-
-
 
