@@ -26,6 +26,8 @@ $$ \textbf{B} \subset \textbf{A}\,,$$ che si legge: \quotes{$\textbf{B}$ è un \
 \quotes{$\textbf{B}$ è \tit{contenuto} in $\textbf{A}$}, o  \quotes{$\textbf{A}$ \tit{contiene} $\textbf{B}$}.  
 La stessa relazione si può esprimere con il simbolo \quotes{rovesciato} $\supset$ (\quotes{\tit{superset}}) purché venga scambiata la posizione dei 2 insiemi: $$ \textbf{A} \supset \textbf{B}\,.$$ Osserviamo che il verificarsi di entrambe le relazioni $\textbf{B} \subset \textbf{A}$ e $\textbf{A} \subset \textbf{B}$ implica che ciascun elemento di $\textbf{A}$ è anche contenuto in $\textbf{B}$ e viceversa; si tratta dunque del \tbi{medesimo} insieme. Questa possibilità non rappresenta qualcosa di bizzarro poiché gli \tit{insiemi} $\textbf{A}$ e $\textbf{B}$ potrebbero essere stati definiti a partire da \tit{differenti premesse} nel qual caso dimostrare la proposizione $\textbf{A} = \textbf{B}$, cioè che essi denotino necessariamente un identico insieme, può non essere affatto ovvio dalle premesse. 
 
+Tra gli insiemi ammettiamo l'insieme \tbi{vuoto}, che indichiamo con il simbolo $\emptyset$, e precisiamo il significato dei simboli di inclusione affermando che le espressioni $\tbf{X} \subset \tbf{X}$ e $\tbf{X} \supset \tbf{X}$ sono sempre \tbi{Vere} per qualunque \tit{insieme} $\tbf{X}$. 
+
 Stabilire l'esistenza (o meno) della relazione di inclusione tra 2 insiemi può essere immediato per insiemi con \quotes{pochi} elementi listati esplicitamente, uno per uno, nella definizione di entrambi. Esempio: 
 $$ \textbf{A} = \{a, b, c, d, e\};\quad   \textbf{B} = \{c, d, e\}.$$
 In questo caso \tit{ogni elemento} di \textbf{B} è anche contenuto in \textbf{A}, 
@@ -33,17 +35,13 @@ quindi \textbf{B} è un \tit{sottoinsieme} di \textbf{B}, dunque $\textbf{B} \su
 
 Questo approccio non è proponibile per stabilire (dimostrare o negare) relazioni di \tit{contenimento} tra insiemi definiti in modo meno esplicito, come vedremo nel caso di $\N$ e dei suoi sottoinsiemi.  
 
-Una caratteristica dell'insieme $\N$ è di contenere un numero \tbi{infinito} (cioè \quotes{\tbi{non} finito}) di \tit{elementi}. Per comprendere il significato di questa affermazione, è opportuno capire cosa invece caratterizzi un insieme \quotes{\tbi{finito}}.     
+Una caratteristica dell'insieme $\N$ è di contenere un numero \tbi{infinito} (cioè \quotes{\tbi{non} finito}) di \tit{elementi}. Per comprendere il significato di questa affermazione, è opportuno intenderci su cosa caratterizzi invece un insieme \quotes{\tbi{finito}}.     
 
-Diciamo che un insieme è \tbi{finito} se ciascuno dei suoi \tit{elementi} può essere associato in modo \tit{univoco} ad uno dei \tit{nomi} contenuti in una \tbi{lista}. Ci acccordiamo sul fatto che il termine \tit{lista} denoti una successione di tali \tit{nomi}, ciascuno dato come stringa di lettere (o singole lettere) di un \tit{alfabeto}, e separati tra loro dal carattere \quotes{\tbf{,}}. Deve naturalmente essere soddisfatto il requisito che nessun elemento (\tit{nome}) sia identico ad un altro nome nella medesima lista, e che quest'ultima li includa \tbi{tutti} esplicitamente\footnote{E' evidente che stiamo cercando di fare in modo che una \tit{lista} sia \tbf{finita} \tit{per definizione}.}. 
+Diciamo che un insieme è \tbi{finito} se ciascuno dei suoi \tit{elementi} può essere associato in modo \tit{univoco} ad uno dei \tit{nomi} contenuti in una \tbi{lista}. Ci accordiamo sul fatto che il termine \tit{lista} denoti una successione di tali \tit{nomi}, ciascuno dato come stringa di lettere (o singole lettere) di un \tit{alfabeto}, e separati tra loro dal carattere \quotes{\tbf{,}}. Deve naturalmente essere soddisfatto il requisito che nessun elemento (\tit{nome}) sia identico ad un altro nome nella medesima lista, e che quest'ultima li includa \tbi{tutti} esplicitamente\footnote{Stiamo cercando di fare in modo che ogni \tit{lista} sia, \tit{per definizione}, finita.}. 
 
-Iniziamo considerando la lista finita di \tbi{simboli} $$\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}$$  
-ove il simbolo $0$ denota l'elemento \tit{zero}  dell'insieme $\N$ (in notazione compatta: $0 \in \N$). 
-A tutti noi è già stato insegnato che ciascuno di questi simboli è il \tit{nome} utilizzato per indicare, nel \tbi{sistema decimale}, tutti e soli i numeri interi che si possono \tit{rappresentare} con una \tbi{singola cifra}. Qualunque intero, comunque \tit{grande}, può essere rappresentato in questa notazione purché si utilizzi una successione sufficientemente lunga di questi simboli. Poiché \tbi{non vi è alcun limite} al numero di cifre utilizzabili per indicare un numero intero, diciamo che l'insieme $\N$ è infinito. 
-Naturalmente sappiamo che la scelta di una notazione basata su un numero di simboli dato dalla somma delle dita di noi umani non ha nulla di fondamentale. Con gli stessi principi tutti gli interi possono trovare una rappresentazione facendo uso di soli due simboli ($0$ e $1$) nel sistema di rappresentazione \tit{binario}. 
-
-%Con entrambe le notazioni (\tit{decimale} o \tit{binaria}) è possibile aumentare il numero di cifre per poter rappresentare qualsiasi numero intero, comunque grande. 
-Ecco come sono rappresentati gli interi da $0$ a $64 = 2^{6}$, in \tit{notazione binaria}: 
+Iniziamo considerando la lista finita di \tbi{simboli} (o \tit{cifre}) $$\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}$$  
+ove il simbolo $0$ \tit{denota} l'elemento \tit{zero}  dell'insieme $\N$ (in notazione compatta: $0 \in \N$). 
+Come ci hanno insegnato, una di queste cifre, presa individualmente,  costituisce la \tit{rappresentazione}, nel \tbi{sistema decimale}, di tanti numeri interi quante sono le dita delle nostre mani. Un intero comunque \tit{grande}, può essere rappresentato nel sistema decimale purché si utilizzi una successione abbastanza lunga di queste cifre. Poiché \tbi{non vi è alcun limite} al numero di cifre utilizzabili, diciamo che l'insieme $\N$ è infinito. Con gli stessi principi tutti gli interi possono essere rappresentati facendo uso di \tbi{due} soli  simboli\footnote{Una notazione basata su un \tbi{unico} simbolo sarebbe ovviamente troppo primitiva.}: $0$ e $1$. Questa scelta definisce il sistema di rappresentazione \tit{binario}. Ecco come si rappresentano, in \tit{notazione binaria}, gli interi da $0$ a $64 = 2^{6}$: 
 \begin{itemize}
 \item        0,      1;     
 \item       10,     11;    
@@ -57,14 +55,17 @@ Ecco come sono rappresentati gli interi da $0$ a $64 = 2^{6}$, in \tit{notazione
 \item   111000, 111001, 111010, 111011, 111100, 111101, 111110, 111111; 
 \end{itemize}
 
-Le regole per passare dalla rappresentazione di un numero intero a quella dell'intero successivo nella notazione binaria sono le seguenti: 
+Verifichiamo da questo esempio le regole per passare dalla rappresentazione di un numero intero $i$ alla rappresentazione dell'intero \tit{successivo} $i+1$ nella notazione binaria: 
 \begin{itemize}
-\item Se la cifra più a destra è \tbf{0} sostituirla con \tbf{1};  \tbi{altrimenti}
-\item Aggiungere la cifra \tbf{0} a destra dell'ultimo \tbf{1}, poi cambiare in \tbf{0} tutte le cifre \tbf{1} a sinistra di quella aggiunta che siano a loro volta precedute a sinistra da \tbf{1}.   
+\item Se la cifra più a destra è \tbf{0} la sostituiamo con \tbf{1};  \tbi{altrimenti}
+\begin{itemize}
+\item Aggiungiamo uno \tbf{0} a destra dell'ultima cifra (\tbf{1}). 
+\item Procedendo da destra verso sinistra, cambiamo ogni \tbf{1} in \tbf{0} se l'\tbf{1} era preceduto (a sinistra) da un altro \tbf{1}, altrimenti ci fermiamo. 
+\end{itemize}
 \end{itemize}
 
 Se ora usiamo l'espressione $2^n$ per denotare la potenza $n$-esima di $2$ si può verificare che la cifra \tbf{1} 
- in ultima posizione (a destra) nella rappresentazione binaria di un numero intero contribuisce al valore dell'intero con $1$ \tbi{unità} cioè $1 = 2^0$ mentre la cifra \tbf{1} che si trovi $m$ posizioni a sinistra dell'ultima contribuisce al valore dell'intero con cioè $2^m$ unità. Per fare un parallelo tra le notazioni binaria e decimale:  
+ in ultima posizione (a destra) nella rappresentazione binaria di un numero intero contribuisce al valore dell'intero con $1$ \tbi{unità} cioè $1 = 2^0$ mentre la cifra \tbf{1} che si trovi $m$ posizioni a sinistra dell'ultima contribuisce al valore dell'intero con cioè $2^m$ unità. Per fare un parallelo tra le notazioni \tit{binaria} e quella \tit{decimale}:  
 \begin{itemize}
 \item  \tbf{Binario}: La cifra \tbf{1} seguita da $m$ zeri indica l'intero $2^m$;
 \item  \tbf{Decimale}: La cifra \tbf{1} seguita da $m$ zeri indica l'intero $10^m$.
@@ -74,15 +75,41 @@ Se ora usiamo l'espressione $2^n$ per denotare la potenza $n$-esima di $2$ si pu
 
 %=============================================================================
 
-Spesso un insieme infinito, ad esempio $\N$, viene usato come contesto in cui definire dei sottoinsiemi cui siamo effettivamente interessati, ad esempio i numeri \tit{pari}, \tit{dispari}, \tit{primi}, etc. 
-La definizione di questi insiemi prende allora la forma seguente:  
-\begin{itemize}
-\item PARI:     $\{ n \in \N	\mid \{ \exists m \in \N \mid \{ n = 2 \times m \} \}$
-\item DISPARI   $\{ n \in \N	\mid \{ \exists m \in \N \mid \{ n = 2 \times m  + 1\} \}$
-\end{itemize}
-   
+Spesso un insieme infinito come $\N$ viene usato come \quotes{contesto} all'interno del quale individuare dei \tit{sottoinsiemi} interessanti. Sia ora $\mathbf{A}$ un insieme (non importa se finito o infinito). La \tit{forma} che utilizziamo per definire un sottoinsieme $\mathbf{S} \subset \mathbf{A}$ deve permettere a chiunque di stabilire, per qualsiasi elemento $x \in \mathbf{A}$, se  $x$ \tbf{è} un elemento di $\mathbf{S}$ ($x \in \mathbf{S}$) o \tbf{non} lo \tbf{è} ($x \notin \mathbf{S}$). Sia ora $\mathbf{P}(x)$ una \tit{proposizione} che afferma qualcosa riguardo ad $x$, e che possa essere valutata come \tbi{vera} ($\mathbf{V}$) o \tbi{falsa} ($\mathbf{F}$) in funzione del particolare elemento 
+$y \in \mathbf{A}$ scelto come \tit{valore} della \tit{variabile} $x$ nella proposizione $\mathbf{P}$.  
 
-l'insieme dei primi 10 numeri interi   i suoi elementi possono essere Infatti molti insiemi di fondamentale importanza sono \quotes{infiniti}, cioè non possono essere messiCome vedremo molti insiemi Il motivo principale è che molti insiemi vengono definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N^+$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}) che ricevono 2 numeri interi e ne producono un terzo. 
+Applichiamo quanto detto alla definizione di due sottoinsiemi di $\N$ e precisamente quello degli interi che chiamiamo \tbi{pari} e quello degli interi che chiamiamo \tbi{dispari}. Iniziamo definendo le due proposizioni che debbono determinare l'appartenenza al sottoinsieme dei \tbi{pari} e, rispettivamente, a quello dei \tbi{dispari}:
+\begin{itemize}
+\item $P_{p}(x)$ : \tbi{Esiste} $m$ nell'insieme $\N$ \tbi{tale che} $x = 2 \times m$   
+\item $P_{d}(x)$ : \tbi{Esiste} $m$ nell'insieme $\N$ \tbi{tale che} $x = 2 \times m + 1$
+\end{itemize}
+
+Siano date le \tit{proposizioni} $P_{p}(x)$ e $P_{d}(x)$ che esprimono le condizione di \tit{appartenenza}. Allora i corrispondenti \tbi{insiemi} si possono semplicemente indicare come  $\{P_{p}(x)\}$ e  $\{P_{d}(x)\}$, intendendo che ciascun insieme contiene quegli elementi che rendono \tbi{vera} la proposizione che li definisce. Osserviamo che nella definizione di un insieme, esprimere la condizione che un \quotes{oggetto} vi appartenga può risultare più complicato che esprimere la condizione contraria. Se la condizione che $x$ \tbi{non} vi appartenga si esprime facilmente con la proposizione $P(x)$, allora la \tit{negazione} di $P(x)$, che si denota con l'espressione $\neg P(x)$ è la scelta migliore per definire il nostro insieme.
+
+Le forme che può prendere una \tit{proposizione} sono oggetto della \tbi{Logica delle Proposizioni} che si occupa di determinare la verità o falsità di proposizioni \tbi{composte} di una o più proposizioni \tit{elementari}. Di queste ultime non si indaga la forma (struttura) ma si conosce (o si assume che sia possibile determinare) solamente il \quotes{valore}, che può  essere \tit{vero} (\tbf{V}) o \tit{falso} (\tbf{F}). Proposizioni più complesse sono ammesse, nella logica delle proposizioni, combinando due proposizioni già formate (elementari o complesse) per mezzo dei \quotes{connettivi} logici $\land, \lor, \oplus$, e $\Rightarrow$:\\
+
+\begin{tabular}{|c|c|c|l|}	% l, c, r
+  \hline
+  Simb. & Nome & & \tbf{VERA se e solo se:}\\
+  \hline
+  $\land$ & \tbf{and} &$P \land Q$ &  $P$ e $Q$ sono entrambe VERE\\
+  $\lor$ & \tbf{or} &$P \lor  Q$ & $P$ e $Q$ \tbf{non} sono entrambe FALSE\\
+  $\oplus$ & \tbf{xor} & $P \oplus Q$ & $P$ e $Q$ \tbf{non} entrambe VERE (o FALSE) \\
+  $\Rightarrow$ &\tbf{implies} & $P \Rightarrow Q$ &  $Q$ è VERA o $P$ è FALSA.\\ 
+  \hline
+\end{tabular}\\ \\
+
+L'attrezzatura logica fin qui esposta -- proposizioni elementari combinate al bisogno con \tbi{connettivi logici} -- non è sufficiente. Una \tit{base} adeguata per la formulazione e la comunicazione della matematica richiede due ulteriori \quotes{\tit{mezzi}} che sono trattati dalla cosiddetta \tbi{Logica dei Predicati}:
+\begin{itemize}
+\item Un simbolo ($\exists$) con cui trasformare una \tit{proposizione} $P(x)$ nella variabile $x$ nel \tbi{predicato}
+$$\exists \bar{x} \in S \mid P(\bar{x}):$$
+\quotes{\tbi{Esiste} in $S$ un elemento $\bar{x}$ per cui la proposizione $P$ è \tbi{vera}.}  
+\item Un simbolo ($\forall$)  con cui trasformare una \tit{proposizione} $P(x)$ nella variabile $x$ nel \tbi{predicato}
+$$\forall \bar{x} \in S; P(\bar{x}):$$
+\quotes{\tbi{Per ogni} elemento $\bar{x}$ in $S$ la proposizione $P$ è \tbi{vera}.}
+\end{itemize}
+    
+Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}) che ricevono 2 numeri interi e ne producono un terzo. 
 
 
 
@@ -97,16 +124,6 @@ l'insieme dei primi 10 numeri interi   i suoi elementi possono essere Infatti mo
 % Elementi inversi rispetto all'operazione di moltiplicazione >> frazioni apparenti
  
 E' quindi evidente che ogni intero positivo può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. 
-
-Nel caso dell'insieme dei numeri interi $\N$, così come nel caso di altri insiemi numerici che studieremo più avanti,  (i gli interi 
-
-
-Ad esempio, quando parliamo dei numeri \tbi{pari} o dei numeri \tbi{dispari}, intendiamo rispettivamente: 
-\begin{itemize}
-\item l'insieme $\{ x \in \N\, ; \exists y \in \N \tbf{AND} \cap x = 2 \times y \}$
-\item l'insieme $\{ x \in \N\, ; \exists y \in \N \tbf{AND} \cap x = 2 \times y + 1\}$
-\end{itemize}
-
 
 Cominciamo il nostro studio degli interi concentrandoci sugli interi \tbi{positivi}, cioè quelli contenuti nel sottoinsieme di $\N$ da cui lo $0$ è stato escluso. Indicheremo l'insieme degli interi positivi con il simbolo $\N^+$.        
 
