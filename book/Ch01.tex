@@ -65,7 +65,7 @@ Verifichiamo da questo esempio le regole per passare dalla rappresentazione di u
 \end{itemize}
 
 Se ora usiamo l'espressione $2^n$ per denotare la potenza $n$-esima di $2$ si può verificare che la cifra \tbf{1} 
- in ultima posizione (a destra) nella rappresentazione binaria di un numero intero contribuisce al valore dell'intero con $1$ \tbi{unità} cioè $1 = 2^0$ mentre la cifra \tbf{1} che si trovi $m$ posizioni a sinistra dell'ultima contribuisce al valore dell'intero con cioè $2^m$ unità. Per fare un parallelo tra le notazioni \tit{binaria} e quella \tit{decimale}:  
+ in ultima posizione (a destra) nella rappresentazione binaria di un numero intero contribuisce al valore dell'intero con $1$ \tbi{unità} cioè $1 = 2^0$ mentre la cifra \tbf{1} che si trovi $m$ posizioni a sinistra dell'ultima contribuisce al valore dell'intero con $2^m$ unità. Per fare un parallelo tra le notazioni \tit{binaria} e quella \tit{decimale}:  
 \begin{itemize}
 \item  \tbf{Binario}: La cifra \tbf{1} seguita da $m$ zeri indica l'intero $2^m$;
 \item  \tbf{Decimale}: La cifra \tbf{1} seguita da $m$ zeri indica l'intero $10^m$.
@@ -108,12 +108,32 @@ $$\exists \bar{x} \in S \mid P(\bar{x}):$$
 $$\forall \bar{x} \in S; P(\bar{x}):$$
 \quotes{\tbi{Per ogni} elemento $\bar{x}$ in $S$ la proposizione $P$ è \tbi{vera}.}
 \end{itemize}
-    
-Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}), che \tit{operano} quindi su 2 numeri in $\N$ per produrre come risultato un terzo elemento di $\N$. In particolare, sarà evidente che ogni intero positivo può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. Tuttavia le \quotes{\tit{operazoni}} definite su un insieme sono un caso particolare del più fondamentale concetto di \tbi{funzione}. Riprenderemo quindi il tema delle operazioni, dopo quello delle funzioni.     
 
+Per completare il quadro delle definizioni relative agli insiemi è utile introdurre il simbolo $\emptyset$ per denotare l'insieme \tbi{vuoto} che \tbi{non} contiene alcun elemento, cioè per il quale la proposizione $x \in \emptyset$ è sempre \tbi{falsa}.\\      
 
+Dato un insieme $\bm{A} \neq \emptyset$ ed un insieme $\bm{B} \neq \emptyset$ entrambi \tbi{non vuoti}  (il simbolo $\neq$ \tbi{nega} l'uguaglianza),  definiamo con l'espressione $\bm{A} \times \bm{B}$ il \quotes{\tbi{prodotto ordinato} di $\bm{A}$ e $\bm{B}$} intendendo con ciò l'insieme i cui elementi sono tutte le  \tbi{coppie} (sequenze  \tit{ordinate} di 2 \tit{componenti}) $(x, y)$ in cui $x \in \bm{A}$ e $y \in \bm{B}$. Se ad esempio $\bm{A} = \{a, b\}$ e $\bm{B} = \{p, q, r\}$  
+\begin{align*}
+\bm{A} \times \bm{B} =  \{ &(a, p), (a, q), (a, r), \\
+						   &(b, p), (b, q), (b, r)  \}.
+\end{align*}
+
+Generalizzando possiamo ammettere come elementi dell'insieme prodotto 
+$$\bm{P} = \bm{I_1} \times \dots \times \bm{I_m}$$ 
+tutte le \tbi{sequenze ordinate} di $m \geq 2$ \tit{componenti}, $(x_1, \dots, x_m)$ ove la $k$-esima componente ($x_k$) è un elemento dell'insieme $\bm{I}_k$ (quello indicato alla $k$-esima \tit{posizione} nella definizione del prodotto tra  insiemi). Questa definizione ammette la possibilità che ciascuno degli insiemi che formano il prodotto sia distinto da tutti gli altri come anche, all'estremo opposto, che tutti gli $m$ insiemi siano il medesimo insieme $\bm{Q}$! 
+In questo secondo caso l'insieme prodotto si denota anche come potenza $m$-esima: $$\bm{P} = \bm{Q}^m \overset{\text{def}}{=} \bm{Q} \times \dots \times \bm{Q}.$$
+
+Usiamo la notazione $\operatorname{card}(\bm{A})$ per indicare la \tbi{cardinalità} dell'insieme $\bm{A}$. Se $\bm{A}$ contiene un numero $\tbi{finito}$ di elementi, questo numero é la cardinalità di $\bm{A}$. Se invece gli elementi di  $\bm{A}$ possono essere messi in corrispondenza biunivoca con i numeri interi (gli elementi di $\N$) la sua cardinalità verrà indicata con il simbolo $\aleph_0$. Come vedremo esistono insiemi numerici \tbi{non} \tit{numerabili}, la cui cardinalità verrà espressa con un diverso simbolo.\\  
+
+Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}), che \tit{operano} quindi su 2 numeri in $\N$ per produrre come risultato un terzo elemento di $\N$. In particolare, sarà evidente che ogni intero positivo può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. Tuttavia le \quotes{\tit{operazoni}} definite su un insieme sono un caso particolare del più fondamentale concetto di \tbi{funzione}. Riprenderemo quindi il tema delle \tit{operazioni} dopo quello delle \tit{funzioni}.
 
 \section{Funzioni}
+Dati gli insiemi \tbf{A} e \tbf{B}, non necessariamente distinti\footnote{Ammettiamo dunque la possibilità che \tbf{A} e \tbf{B}  denotino il medesimo insieme.} e \tit{diversi} dall'insieme vuoto ($\bm{A} \neq \emptyset\,; \bm{B} \neq \emptyset $) l'espressione $$f \,:\; \bm{A} \rightarrow \bm{B}$$
+afferma l'esistenza della \tit{funzione} di \tbi{nome} \tit{f}, cioè di una \tbi{regola} che ad ogni elemento $x \in \bm{A}$ fa corrispondere $\bm{1}$ elemento $y \in \bm{B}$ che si denota come $f(x)$.  
+
+Quello di \tit{funzione} è il più importante tra i concetti fondativi della matematica. Nella nostra esposizione siamo partiti dagli \tit{insiemi} perché essi vengono richiamati esplicitamente nella \tbi{definizione} di funzione. 
+
+
+
 
 
 \section{TBD}
