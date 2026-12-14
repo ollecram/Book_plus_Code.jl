@@ -129,7 +129,7 @@ Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza
 
 \section{Funzioni}
 Dati due insiemi \tbf{A} e \tbf{B}, non necessariamente distinti\footnote{Ammettiamo dunque la possibilità che \tbf{A} e \tbf{B}  denotino il medesimo insieme.} e \tit{diversi} dall'insieme vuoto ($\bm{A} \neq \emptyset\,; \bm{B} \neq \emptyset $) l'espressione $$f \,:\; \bm{A} \rightarrow \bm{B}$$
-afferma l'esistenza della \tit{funzione} di \tbi{nome} \tit{f}, cioè di una \tbi{regola} che ad ogni elemento $x \in \bm{A}$ fa corrispondere $1$ elemento $y \in \bm{B}$. L'insieme $\bm{A}$ si dice \tbi{dominio} della funzione, mentre l'insieme $\bm{B}$ si dice \tbi{codominio}. L'esistenza di questa relazione tra $x \in \bm{A}$ ed $y \in \bm{B}$ si esprime con l'equazione
+afferma l'esistenza della \tit{funzione} di \tbi{nome} \tit{f}, cioè di una \tbi{regola} che a ciascun elemento $x \in \bm{A}$ fa corrispondere un unico elemento $y \in \bm{B}$. L'insieme $\bm{A}$ si dice \tbi{dominio} della funzione, mentre l'insieme $\bm{B}$ si dice \tbi{codominio}. L'esistenza di questa relazione tra $x \in \bm{A}$ ed $y \in \bm{B}$ si esprime con l'equazione
 $$y = f(x)\,.$$
 
 Quello di \tit{funzione} è il più importante tra i concetti fondativi della matematica. Se in questo primo capitolo siamo partiti dagli \tit{insiemi} è perché essi giocano un ruolo essenziale nella definizione appena data di \tit{funzione}.
@@ -154,19 +154,37 @@ Allora $f$, essendo allo stesso tempo \tit{iniettiva} \tbi{e} \tit{surgettiva}, 
 
 $$f^{-1} \,:\; \bm{B} \rightarrow \bm{A} \mid \{ f^{-1}(\bar{y}) = \bar{x} \mid \{f(\bar{x}) = \bar{y}\} \}$$
 
-A parole: $f^{-1}(\bar{y})$ è la \tit{contro-immagine} di $\bar{y} \in \bm{B}$. La contro-immagine mediante $f$ di ogni elemento $\bar{y} \in \bm{B}$ \tbi{esiste} poiché $f$ è surgettiva, ed è \tbi{unica}, poiché $f$ è \tbi{iniettiva}.        
+A parole: $f^{-1}(\bar{y})$ è la \tit{contro-immagine}, mediante la $f$, di $\bar{y} \in \bm{B}$. La contro-immagine mediante $f$ di ogni elemento $\bar{y} \in \bm{B}$ \tbi{esiste} poiché $f$ è surgettiva, ed è \tbi{unica}, poiché $f$ è \tbi{iniettiva}.        
 
+
+\section{Insiemi prodotto}
+Dato un insieme $\bm{A}$ ed un insieme $\bm{B}$ definiamo \tbi{insieme prodotto} dei due insiemi, l'insieme 
+$$\bm{A} \times \bm{B}$$\\ delle \tbi{coppie ordinate} $$(x, y)$$ ciascuna delle quali è formata da un elemento $x$ appartenente ad $\bm{A}$ ed un elemento $y$ appartenente a $\bm{B}$: \
+
+$$\bm{A} \times \bm{B} = \{ (x, y) \mid \{ \{x \in \bm{A}\} \land \{y \in \bm{B}\} \} \}\,.$$
  
- 
+Questa definizione si può generalizzare o specializzare nei modi seguenti:
+\begin{itemize}[itemsep=-2pt]
+\item \tbi{Generalizzazione}: Invece di limitarci a $\bm{2}$ insiemi da cui formare delle \tbi{coppie} si ammettono 
+$\bm{n} \geq 2$ insiemi, $\bm{A}_1\:\dots\:\bm{A}_n$ e le sequenze ordinate e finite di $n$ elementi, nelle quali l'elemento $i$-esimo appartiene all'insieme $\bm{A}_i$. Useremo il termine \quotes{\tbi{ennupla}} per indicare la sequenza 
+$$(x_1, \dots, x_n) \in \bm{A}_1 \times \:\dots\: \times \bm{A}_n\,.$$   
+\item \tbi{Specializzazione}: Un medesimo insieme può apparire più di una volta nel prodotto. Ad esempio, potrei avere un insieme $\bm{\Lambda}$ ed un insieme $\bm{\Delta}$ e formare, fra i tanti possibili, i seguenti prodotti:\\ 
+$\bm{\Lambda} \times \bm{\Lambda} \times \bm{\Delta} \times \bm{\Lambda} \times \bm{\Lambda}\,;$\\
+$\bm{\Delta} \times \bm{\Delta} \times \bm{\Lambda} \times \bm{\Delta} \times \bm{\Delta}\,.$ 
+\end{itemize}  
+
+Il prodotto in cui l'\tbi{unico} insieme $\bm{A}$ appare $m$ volte si indica con $\bm{A}^m$. 
+
+\section{Operazioni in un insieme}
+
+Come vedremo, vi sono molti esempi (in matematica) in cui, presi $2$ elementi dell'insieme (\tbi{operandi}) questi possono essere \tit{combinati} per ottenere un terzo elemento (il \tbi{risultato}) del medesimo insieme. Questo tipo di combinazione prende il nome di \tbf{operazione} \tbi{binaria} per il numero degli operandi  e si qualifica come \tbi{interna} per il fatto che gli operandi e il risultato appartengono tutti al medesimo insieme.   
+
+Come vedremo vi sono insiemi in cui ha senso prendere in considerazione \tit{operazioni} con più di $2$ elementi dell'insieme in questione. Ad esempio, $3$ vettori dello spazio tridimensionale $\R^{3}$ (vedi Capitolo \tbi{???}) costituiscono gli argomenti del cosiddetto \tbi{prodotto vettoriale} che quindi costituisce una \tbf{operazione} \tbi{ternaria}. Essendo poi il risultato un elemento di $\R \neq \R^3$ si tratta di una operazione \tbi{esterna}.
 
 
+\subsection{Operazioni sugli Interi}
+In questa sezione studiamo operazioni definite sull'insieme $\N$ degli interi. In alcuni casi può essere utile restringere l'attenzione all'insieme degli interi \tbi{positivi}, cioè quelli contenuti nel sottoinsieme di $\N$ da cui lo $0$ è stato escluso. Indicheremo l'insieme degli interi positivi con il simbolo $\N^+$. 
 
-
-
-\section{TBD}
-
-
-Cominciamo il nostro studio degli interi concentrandoci sugli interi \tbi{positivi}, cioè quelli contenuti nel sottoinsieme di $\N$ da cui lo $0$ è stato escluso. Indicheremo l'insieme degli interi positivi con il simbolo $\N^+$.        
 
 % Problema della denotazione degli elementi in insieme infiniti
 % Operazione di somma
