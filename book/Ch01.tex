@@ -129,24 +129,32 @@ Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza
 
 \section{Funzioni}
 Dati due insiemi \tbf{A} e \tbf{B}, non necessariamente distinti\footnote{Ammettiamo dunque la possibilità che \tbf{A} e \tbf{B}  denotino il medesimo insieme.} e \tit{diversi} dall'insieme vuoto ($\bm{A} \neq \emptyset\,; \bm{B} \neq \emptyset $) l'espressione $$f \,:\; \bm{A} \rightarrow \bm{B}$$
-afferma l'esistenza della \tit{funzione} di \tbi{nome} \tit{f}, cioè di una \tbi{regola} che ad ogni elemento $x \in \bm{A}$ fa corrispondere $1$ elemento $y \in \bm{B}$ che si denota come $f(x)$. L'insieme $\bm{A}$ si dice \tbi{dominio} della funzione, mentre l'insieme $\bm{B}$ si dice \tbi{codominio}. 
+afferma l'esistenza della \tit{funzione} di \tbi{nome} \tit{f}, cioè di una \tbi{regola} che ad ogni elemento $x \in \bm{A}$ fa corrispondere $1$ elemento $y \in \bm{B}$. L'insieme $\bm{A}$ si dice \tbi{dominio} della funzione, mentre l'insieme $\bm{B}$ si dice \tbi{codominio}. L'esistenza di questa relazione tra $x \in \bm{A}$ ed $y \in \bm{B}$ si esprime con l'equazione
+$$y = f(x)\,.$$
 
 Quello di \tit{funzione} è il più importante tra i concetti fondativi della matematica. Se in questo primo capitolo siamo partiti dagli \tit{insiemi} è perché essi giocano un ruolo essenziale nella definizione appena data di \tit{funzione}.
 Passiamo ora a considerare alcune \tbi{proprietà} che permettono di caratterizzare alcune funzioni rispetto ad altre. 
 In particolare, una funzione $f \,:\; \bm{A} \rightarrow \bm{B}$ si dice 
-\begin{itemize}
+\begin{itemize}[itemsep=-2pt]
 \item \tbi{Iniettiva} se, dati $x_1 \in \bm{A}, x_2 \in \bm{A},$ con $x_1 \neq x_2$, allora $f(x_1) \neq f(x_2)$;   
 \item \tbi{Surgettiva} se, $\forall y \in \bm{B}\quad \exists x \in \bm{A} \mid f(x) = y$.   
 \end{itemize} 
 
-Dato $x \in \bm{A}$ ed $y = f(x) \in \bm{B}$ si dice che $y$ è l'\tbi{immagine} in $\bm{B}$ di $x$. 
+Dato $x \in \bm{A}$ ed $y = f(x) \in \bm{B}$ si dice che $y$ è l'\tbi{immagine} di $x$ in $\bm{B}$ \tit{mediante} $f$. 
 Dato un \tit{sottoinsieme} $\bm{X} \subset \bm{A}$, consideriamo il sottoinsieme 
 $$\bm{Y} \subset \bm{B} \mid \{ y \in \bm{Y}\} \rightarrow \{\exists x \in \bm{X} \mid y =  f(x)\}$$ 
-A parole: $\bm{Y}$ è il sottoinsieme di $\bm{B}$ che include le \tit{immagini} secondo $f$ di tutti gli elementi di $\bm{X} \subset \bm{A}$. Ciò si esprime anche dicendo che:\\
-\quotes{$\bm{Y}$ è l'\tbi{immagine} di $\bm{X}$ secondo la $f$}, oppure che:\\
-\quotes{$\bm{X}$ è la \tbi{contro-immagine} di $\bm{Y}$ secondo la $f$}. \\
+A parole: $\bm{Y}$ è il sottoinsieme di $\bm{B}$ che include le \tit{immagini} mediante $f$ di tutti gli elementi di 
+$\bm{X} \subset \bm{A}$. Ciò si esprime anche dicendo che:\\
+\quotes{$\bm{Y}$ è l'\tbi{immagine} di $\bm{X}$ mediante la $f$}, oppure che:\\
+\quotes{$\bm{X}$ è la \tbi{contro-immagine} di $\bm{Y}$ mediante la $f$}. \\
 
-Osserviamo che, se $f$ è \tbi{iniettiva}, gli insiemi $\bm{X}$ e $\bm{Y}$ hanno lo stesso numero di elementi, poiché ogni elemento di $\bm{Y}$ è immagine di un unico elemento di $\bm{A}$.  
+Osserviamo che, se $f$ è \tit{iniettiva} \tbi{e} \tit{surgettiva}, gli insiemi $\bm{X}$ e $\bm{Y}$ hanno lo stesso numero di elementi, poiché ogni elemento di $\bm{Y}$ è \tit{immagine} di un unico elemento di $\bm{X}$ ed ogni elemento di $\bm{X}$ è \tit{contro-immagine} di un unico elemento di $\bm{Y}$.  
+
+Allora $f$, essendo allo stesso tempo \tit{iniettiva} \tbi{e} \tit{surgettiva}, stabilisce una \tbi{corrispondenza biunivoca} tra l'insieme $\bm{A}$ (dominio) e l'insieme $\bm{B}$ (codominio). Dall'esistenza della funzione $f \,:\; \bm{A} \rightarrow \bm{B}$ segue allora necessariamente l'esistenza della funzione \tbi{inversa} $f^{-1}$, che ad ogni elemento $y \in \bm{B}$ fa corrispondere la controimmagine $x \in \bm{A}$ mediante la $f$. Proponiamo una possibile definizione \tit{formale} della funzione inversa: 
+
+$$f^{-1} \,:\; \bm{B} \rightarrow \bm{A} \mid \{ f^{-1}(\bar{y}) = \bar{x} \mid \{f(\bar{x}) = \bar{y}\} \}$$
+
+A parole: $f^{-1}(\bar{y})$ è la \tit{contro-immagine} di $\bar{y} \in \bm{B}$. La contro-immagine mediante $f$ di ogni elemento $\bar{y} \in \bm{B}$ \tbi{esiste} poiché $f$ è surgettiva, ed è \tbi{unica}, poiché $f$ è \tbi{iniettiva}.        
 
  
  
