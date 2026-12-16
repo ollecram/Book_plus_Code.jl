@@ -115,7 +115,14 @@ Dato un insieme $\bm{A}$ ed un insieme $\bm{B}$ definiamo \tbi{insieme prodotto}
 $$\bm{A} \times \bm{B}$$ 
 delle \tbi{coppie ordinate} $(x, y)$ ciascuna delle quali è formata da un elemento $x$ appartenente ad $\bm{A}$ ed un elemento $y$ appartenente a $\bm{B}$:
 $$\bm{A} \times \bm{B} = \{ (x, y) \mid \{ \{x \in \bm{A}\} \land \{y \in \bm{B}\} \} \}\,.$$
-Questa definizione si può generalizzare o specializzare nei modi seguenti:
+
+Nel caso di 2 insiemi \tit{finiti} $\bm{A} = \{a, b\}$ e $\bm{B} = \{p, q, r\}$ il loro prodotto è l'insieme che contiene le \tbi{coppie} seguenti:   
+\begin{align*}
+\bm{A} \times \bm{B} =  \{ &(a, p), (a, q), (a, r), \\
+						   &(b, p), (b, q), (b, r)  \}.
+\end{align*}
+
+Questa definizione si può generalizzare o specializzare:
 \begin{itemize}[itemsep=-2pt]
 \item \tbi{Generalizzazione}: Invece di limitarci a $\bm{2}$ insiemi da cui formare delle \tbi{coppie} si ammettono 
 $\bm{n} \geq 2$ insiemi, $\bm{A}_1\:\dots\:\bm{A}_n$ e le sequenze ordinate e finite di $n$ elementi, nelle quali l'elemento $i$-esimo appartiene all'insieme $\bm{A}_i$. Useremo il termine \quotes{\tbi{ennupla}} per indicare la sequenza 
@@ -125,24 +132,19 @@ $\bm{\Lambda} \times \bm{\Lambda} \times \bm{\Delta} \times \bm{\Lambda} \times 
 $\quad \quad \bm{\Delta} \times \bm{\Delta} \times \bm{\Lambda} \times \bm{\Delta} \times \bm{\Delta}\,.$ 
 \end{itemize}  
 
-Il prodotto in cui l'\tbi{unico} insieme $\bm{A}$ appare $m$ volte si indica con $\bm{A}^m$. 
-
-Dato un insieme $\bm{A} \neq \emptyset$ ed un insieme $\bm{B} \neq \emptyset$ entrambi \tbi{non vuoti}  (il simbolo $\neq$ \tbi{nega} l'uguaglianza),  definiamo con l'espressione $\bm{A} \times \bm{B}$ il \quotes{\tbi{prodotto ordinato} di $\bm{A}$ e $\bm{B}$} intendendo con ciò l'insieme i cui elementi sono tutte le  \tbi{coppie} (sequenze  \tit{ordinate} di 2 \tit{componenti}) $(x, y)$ in cui $x \in \bm{A}$ e $y \in \bm{B}$. Se ad esempio $\bm{A} = \{a, b\}$ e $\bm{B} = \{p, q, r\}$  
-\begin{align*}
-\bm{A} \times \bm{B} =  \{ &(a, p), (a, q), (a, r), \\
-						   &(b, p), (b, q), (b, r)  \}.
-\end{align*}
-
-Generalizzando possiamo ammettere come elementi dell'insieme prodotto 
+Possiamo dunque ammettere come elementi dell'insieme prodotto 
 $$\bm{P} = \bm{I_1} \times \dots \times \bm{I_m}$$ 
 tutte le \tbi{sequenze ordinate} di $m \geq 2$ \tit{componenti}, $(x_1, \dots, x_m)$ ove la $k$-esima componente ($x_k$) è un elemento dell'insieme $\bm{I}_k$ (quello indicato alla $k$-esima \tit{posizione} nella definizione del prodotto tra  insiemi). Questa definizione ammette la possibilità che ciascuno degli insiemi che formano il prodotto sia distinto da tutti gli altri come anche, all'estremo opposto, che tutti gli $m$ insiemi siano il medesimo insieme $\bm{Q}$. 
 In questo secondo caso l'insieme prodotto si denota anche come potenza $m$-esima: 
 $$\bm{Q}^m \overset{\text{def}}{=} \bm{Q} \times \dots \times \bm{Q}.$$
 
 Usiamo la notazione $\operatorname{card}(\bm{A})$ per indicare la \tbi{cardinalità} dell'insieme $\bm{A}$. Se $\bm{A}$ contiene un numero $\tbi{finito}$ di elementi, questo numero é la cardinalità di $\bm{A}$. Se invece gli elementi di  $\bm{A}$ possono essere messi in corrispondenza biunivoca con i numeri interi (gli elementi di $\N$) la sua cardinalità verrà indicata con il simbolo $\aleph_0$. Come vedremo esistono insiemi numerici \tit{infiniti} (al pari di $\N$) i cui elementi non possono però essere messi in corrispondenza biunivoca con gli elementi di $\N$ e, per questo motivo vengono detti \tbi{non} \tit{numerabili}. La cardinalità di questi insiemi verrà espressa con un simbolo \tit{differente} da 
-$\aleph_0\,$.\\  
+$\aleph_0\,$.  
 
-Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}), che \tit{operano} quindi su 2 numeri in $\N$ per produrre come risultato un terzo elemento di $\N$. In particolare, sarà evidente che ogni intero positivo può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. Le \quotes{\tit{operazoni}} definite su un insieme sono un caso particolare del più fondamentale concetto di \tbi{funzione}. Il tema delle \tit{operazioni} verrà quindi ripreso dopo che avremo introdotto il concetto di \tit{funzione}.
+Segue dalle definizioni che la \tit{cardinalità} del prodotto di 2 insiemi \tbi{finiti} è il numero intero che si ottiene come prodotto delle rispettive cardinalità. 
+
+
+Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}), che \tit{operano} quindi su 2 numeri in $\N$ per produrre come risultato un terzo elemento di $\N$. In particolare, ogni intero positivo diverso da $0$ può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. Le \quotes{\tit{operazoni}} definite su un insieme sono un caso particolare del più fondamentale concetto di \tbi{funzione}, che ora ci apprestiamo a trattare e di cui avremo bisogno come termine di paragone per illuminare il concetto di \tit{operazione}.
 
 \section{Funzioni}
 Dati due insiemi \tbf{A} e \tbf{B}, non necessariamente distinti\footnote{Ammettiamo dunque la possibilità che \tbf{A} e \tbf{B}  denotino il medesimo insieme.} e \tit{diversi} dall'insieme vuoto ($\bm{A} \neq \emptyset\,; \bm{B} \neq \emptyset $) l'espressione $$f \,:\; \bm{A} \rightarrow \bm{B}$$
@@ -165,9 +167,9 @@ $\bm{X} \subset \bm{A}$. Ciò si esprime anche dicendo che:\\
 \quotes{$\bm{Y}$ è l'\tbi{immagine} di $\bm{X}$ mediante la $f$}, oppure che:\\
 \quotes{$\bm{X}$ è la \tbi{contro-immagine} di $\bm{Y}$ mediante la $f$}. \\
 
-Osserviamo che, se $f$ è \tit{iniettiva} \tbi{e} \tit{surgettiva}, gli insiemi $\bm{X}$ e $\bm{Y}$ hanno lo stesso numero di elementi, poiché ogni elemento di $\bm{Y}$ è \tit{immagine} di un unico elemento di $\bm{X}$ ed ogni elemento di $\bm{X}$ è \tit{contro-immagine} di un unico elemento di $\bm{Y}$.  
+Se $\bm{A}$ e $\bm{B}$ sono insiemi \tbi{finiti}, dalla condizione che $f$ sia \tit{iniettiva} \tbi{e} \tit{surgettiva} segue necessariamente che gli insiemi $\bm{X}$ e $\bm{Y}$ abbiano lo stesso numero di elementi, poiché ogni elemento di $\bm{Y}$ è \tit{immagine} di un unico elemento di $\bm{X}$ ed ogni elemento di $\bm{X}$ è \tit{contro-immagine} di un unico elemento di $\bm{Y}$.  
 
-In questo caso $f$stabilisce una \tbi{corrispondenza biunivoca} tra l'insieme $\bm{A}$ (dominio) e l'insieme $\bm{B}$ (codominio). Dall'esistenza della funzione $f \,:\; \bm{A} \rightarrow \bm{B}$ segue allora necessariamente l'esistenza della funzione \tbi{inversa} $f^{-1}$, che ad ogni elemento $y \in \bm{B}$ fa corrispondere la controimmagine $x \in \bm{A}$ mediante la $f$. Proponiamo una possibile definizione \tit{formale} della funzione inversa: 
+In questo caso $f$ stabilisce una \tbi{corrispondenza biunivoca} tra l'insieme $\bm{A}$ (dominio) e l'insieme $\bm{B}$ (codominio). Dall'esistenza della funzione $f \,:\; \bm{A} \rightarrow \bm{B}$ segue allora necessariamente l'esistenza della funzione \tbi{inversa} $f^{-1}$, che ad ogni elemento $y \in \bm{B}$ fa corrispondere la controimmagine $x \in \bm{A}$ mediante la $f$. Proponiamo una possibile definizione \tit{formale} della funzione inversa: 
 
 $$f^{-1} \,:\; \bm{B} \rightarrow \bm{A} \mid \{ f^{-1}(\bar{y}) = \bar{x} \mid \{f(\bar{x}) = \bar{y}\} \}$$
 
