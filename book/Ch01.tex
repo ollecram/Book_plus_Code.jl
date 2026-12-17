@@ -125,7 +125,9 @@ Nel caso di 2 insiemi \tit{finiti} $\bm{A} = \{a, b\}$ e $\bm{B} = \{p, q, r\}$ 
 Questa definizione si può generalizzare o specializzare:
 \begin{itemize}[itemsep=-2pt]
 \item \tbi{Generalizzazione}: Invece di limitarci a $\bm{2}$ insiemi da cui formare delle \tbi{coppie} si ammettono 
-$\bm{n} \geq 2$ insiemi, $\bm{A}_1\:\dots\:\bm{A}_n$ e le sequenze ordinate e finite di $n$ elementi, nelle quali l'elemento $i$-esimo appartiene all'insieme $\bm{A}_i$. Useremo il termine \quotes{\tbi{ennupla}} per indicare la sequenza 
+$\bm{n} \geq 2$ insiemi, 
+${\bm{A}}_1\:\dots\:{\bm{A}}_n$ 
+e le sequenze ordinate e finite di $n$ elementi, nelle quali l'elemento $i$-esimo appartiene all'insieme $\bm{A}_i$. Useremo il termine \quotes{\tbi{ennupla}} per indicare la sequenza 
 $$(x_1, \dots, x_n) \in \bm{A}_1 \times \:\dots\: \times \bm{A}_n\,.$$   
 \item \tbi{Specializzazione}: Un medesimo insieme può apparire più di una volta nel prodotto. Ad esempio, potrei avere un insieme $\bm{\Lambda}$ ed un insieme $\bm{\Delta}$ e formare, fra i tanti possibili, i seguenti prodotti:\\ 
 $\bm{\Lambda} \times \bm{\Lambda} \times \bm{\Delta} \times \bm{\Lambda} \times \bm{\Lambda}\,\quad \quad$ e 
@@ -147,13 +149,13 @@ Segue dalle definizioni che la \tit{cardinalità} del prodotto di 2 insiemi \tbi
 Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}), che \tit{operano} quindi su 2 numeri in $\N$ per produrre come risultato un terzo elemento di $\N$. In particolare, ogni intero positivo diverso da $0$ può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. Le \quotes{\tit{operazoni}} definite su un insieme sono un caso particolare del più fondamentale concetto di \tbi{funzione}, che ora ci apprestiamo a trattare e di cui avremo bisogno come termine di paragone per illuminare il concetto di \tit{operazione}.
 
 \section{Funzioni}
-Dati due insiemi \tbf{A} e \tbf{B}, non necessariamente distinti\footnote{Ammettiamo dunque la possibilità che \tbf{A} e \tbf{B}  denotino il medesimo insieme.} e \tit{diversi} dall'insieme vuoto ($\bm{A} \neq \emptyset\,; \bm{B} \neq \emptyset $) l'espressione $$f \,:\; \bm{A} \rightarrow \bm{B}$$
+%Dati due insiemi \tbf{A} e \tbf{B}, non necessariamente distinti\footnote{Ammettiamo dunque la possibilità che \tbf{A} e \tbf{B}  denotino il medesimo insieme.} e \tit{diversi} dall'insieme vuoto ($\bm{A} \neq \emptyset\,; \bm{B} \neq \emptyset $) l'espressione $$f \,:\; \bm{A} \rightarrow \bm{B}$$
 afferma l'esistenza della \tit{funzione} di \tbi{nome} \tit{f}, cioè di una \tbi{regola} che a ciascun elemento $x \in \bm{A}$ fa corrispondere un unico elemento $y \in \bm{B}$. L'insieme $\bm{A}$ si dice \tbi{dominio} della funzione, mentre l'insieme $\bm{B}$ si dice \tbi{codominio}. L'esistenza di questa relazione tra $x \in \bm{A}$ ed $y \in \bm{B}$ si esprime con l'equazione
 $$y = f(x)\,.$$
 
 Quello di \tit{funzione} è il più importante tra i concetti fondativi della matematica. Se in questo primo capitolo siamo partiti dagli \tit{insiemi} è perché essi giocano un ruolo essenziale nella definizione appena data di \tit{funzione}.
 Passiamo ora a considerare alcune \tbi{proprietà} che permettono di caratterizzare alcune funzioni rispetto ad altre. 
-In particolare, una funzione $f \,:\; \bm{A} \rightarrow \bm{B}$ si dice 
+In particolare, una funzione $f \,:\; {\bm{A}} \rightarrow {\bm{B}}$ si dice 
 \begin{itemize}[itemsep=-2pt]
 \item \tbi{Iniettiva} se, dati $x_1 \in \bm{A}, x_2 \in \bm{A},$ con $x_1 \neq x_2$, allora $f(x_1) \neq f(x_2)$;   
 \item \tbi{Surgettiva} se, $\forall y \in \bm{B}\quad \exists x \in \bm{A} \mid f(x) = y$.   
@@ -169,11 +171,11 @@ $\bm{X} \subset \bm{A}$. Ciò si esprime anche dicendo che:\\
 
 Se $\bm{A}$ e $\bm{B}$ sono insiemi \tbi{finiti}, dalla condizione che $f$ sia \tit{iniettiva} \tbi{e} \tit{surgettiva} segue necessariamente che gli insiemi $\bm{X}$ e $\bm{Y}$ abbiano lo stesso numero di elementi, poiché ogni elemento di $\bm{Y}$ è \tit{immagine} di un unico elemento di $\bm{X}$ ed ogni elemento di $\bm{X}$ è \tit{contro-immagine} di un unico elemento di $\bm{Y}$.  
 
-In questo caso $f$ stabilisce una \tbi{corrispondenza biunivoca} tra l'insieme $\bm{A}$ (dominio) e l'insieme $\bm{B}$ (codominio). Dall'esistenza della funzione $f \,:\; \bm{A} \rightarrow \bm{B}$ segue allora necessariamente l'esistenza della funzione \tbi{inversa} $f^{-1}$, che ad ogni elemento $y \in \bm{B}$ fa corrispondere la controimmagine $x \in \bm{A}$ mediante la $f$. Proponiamo una possibile definizione \tit{formale} della funzione inversa: 
+In questo caso $f$ stabilisce una \tbi{corrispondenza biunivoca} tra l'insieme $\bm{A}$ (dominio) e l'insieme $\bm{B}$ (codominio). Dall'esistenza della funzione $f \,:\; {\bm{A}} \rightarrow {\bm{B}}$ segue allora necessariamente l'esistenza della funzione \tbi{inversa} $f^{-1}$, che ad ogni elemento $y \in {\bm{B}}$ fa corrispondere la controimmagine $x \in {\bm{A}}$ mediante la $f$. Proponiamo una possibile definizione \tit{formale} della funzione inversa: 
 
-$$f^{-1} \,:\; \bm{B} \rightarrow \bm{A} \mid \{ f^{-1}(\bar{y}) = \bar{x} \mid \{f(\bar{x}) = \bar{y}\} \}$$
+$$f^{-1} \,:\; {\bm{B}} \rightarrow {\bm{A}} \mid \{ f^{-1}(\bar{y}) = \bar{x} \mid \{f(\bar{x}) = \bar{y}\} \}$$
 
-A parole: $f^{-1}(\bar{y})$ è la \tit{contro-immagine}, mediante la $f$, di $\bar{y} \in \bm{B}$. La contro-immagine mediante $f$ di ogni elemento $\bar{y} \in \bm{B}$ \tbi{esiste} poiché $f$ è surgettiva, ed è \tbi{unica}, poiché $f$ è \tbi{iniettiva}.        
+A parole: $f^{-1}(\bar{y})$ è la \tit{contro-immagine}, mediante la $f$, di $\bar{y} \in {\bm{B}}$. La contro-immagine mediante $f$ di ogni elemento $\bar{y} \in {\bm{B}}$ \tbi{esiste} poiché $f$ è surgettiva, ed è \tbi{unica}, poiché $f$ è \tbi{iniettiva}.        
 
 \section{Operazioni in un insieme}
 Dati che siano $2$ elementi di un medesimo insieme $\bm{A}$, che chiameremo \tbi{operandi}, questi possono essere \tit{combinati} per ottenere un terzo elemento (il \tbi{risultato}) appartenente al medesimo insieme. Questo tipo di combinazione prende il nome di \tbf{operazione} \tbi{binaria} (dal numero degli operandi) e si qualifica come \tbi{interna} per il fatto che anche il risultato appartiene al medesimo insieme.
