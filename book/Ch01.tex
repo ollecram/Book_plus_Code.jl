@@ -112,8 +112,7 @@ Per completare la trattazione degli insiemi occorre anche introdurre il simbolo 
 
 \section{Insiemi prodotto}
 Dato un insieme $\bm{A}$ ed un insieme $\bm{B}$ definiamo \tbi{insieme prodotto} dei due insiemi, l'insieme 
-$$\bm{A} \times \bm{B}$$ 
-delle \tbi{coppie ordinate} $(x, y)$ ciascuna delle quali è formata da un elemento $x$ appartenente ad $\bm{A}$ ed un elemento $y$ appartenente a $\bm{B}$:
+$$\bm{A} \times \bm{B}$$ delle \tbi{coppie ordinate} $(x, y)$ ciascuna delle quali è formata da un elemento $x$ appartenente ad $\bm{A}$ ed un elemento $y$ appartenente a $\bm{B}$:
 $$\bm{A} \times \bm{B} = \{ (x, y) \mid \{ \{x \in \bm{A}\} \land \{y \in \bm{B}\} \} \}\,.$$
 
 Nel caso di 2 insiemi \tit{finiti} $\bm{A} = \{a, b\}$ e $\bm{B} = \{p, q, r\}$ il loro prodotto è l'insieme che contiene le \tbi{coppie} seguenti:   
@@ -135,27 +134,34 @@ $\quad \quad \bm{\Delta} \times \bm{\Delta} \times \bm{\Lambda} \times \bm{\Delt
 \end{itemize}  
 
 Possiamo dunque ammettere come elementi dell'insieme prodotto 
-$$\bm{P} = \bm{I_1} \times \dots \times \bm{I_m}$$ 
-tutte le \tbi{sequenze ordinate} di $m \geq 2$ \tit{componenti}, $(x_1, \dots, x_m)$ ove la $k$-esima componente ($x_k$) è un elemento dell'insieme $\bm{I}_k$ (quello indicato alla $k$-esima \tit{posizione} nella definizione del prodotto tra  insiemi). Questa definizione ammette la possibilità che ciascuno degli insiemi che formano il prodotto sia distinto da tutti gli altri come anche, all'estremo opposto, che tutti gli $m$ insiemi siano il medesimo insieme $\bm{Q}$. 
+$$\bm{P} = \bm{S_1} \times \dots \times \bm{S_m}$$ 
+tutte le \tbi{sequenze ordinate} di $m \geq 2$ \tit{componenti}, $(x_1, \dots, x_m)$ ove la $k$-esima componente ($x_k$) è un elemento dell'insieme $\bm{S}_k$ (quello indicato alla $k$-esima \tit{posizione} nella definizione del prodotto tra  insiemi). Questa definizione ammette la possibilità che ciascuno degli insiemi che formano il prodotto sia distinto da tutti gli altri come anche, all'estremo opposto, che tutti gli $m$ insiemi siano il medesimo insieme $\bm{Q}$. 
 In questo secondo caso l'insieme prodotto si denota anche come potenza $m$-esima: 
 $$\bm{Q}^m \overset{\text{def}}{=} \bm{Q} \times \dots \times \bm{Q}.$$
 
-Usiamo la notazione $\operatorname{card}(\bm{A})$ per indicare la \tbi{cardinalità} dell'insieme $\bm{A}$. Se $\bm{A}$ contiene un numero $\tbi{finito}$ di elementi, questo numero é la cardinalità di $\bm{A}$. Se invece gli elementi di  $\bm{A}$ possono essere messi in corrispondenza biunivoca con i numeri interi (gli elementi di $\N$) la sua cardinalità verrà indicata con il simbolo $\aleph_0$. Come vedremo esistono insiemi numerici \tit{infiniti} (al pari di $\N$) i cui elementi non possono però essere messi in corrispondenza biunivoca con gli elementi di $\N$ e, per questo motivo vengono detti \tbi{non} \tit{numerabili}. La cardinalità di questi insiemi verrà espressa con un simbolo \tit{differente} da 
+Usiamo la notazione $\operatorname{\tit{card}}(\bm{A})$ per indicare la \tbi{cardinalità} dell'insieme $\bm{A}$. Se $\bm{A}$ contiene un numero $\tbi{finito}$ di elementi, questo numero é la cardinalità di $\bm{A}$. Se invece gli elementi di  $\bm{A}$ possono essere messi in corrispondenza biunivoca con i numeri interi (gli elementi di $\N$) la sua cardinalità verrà indicata con il simbolo $\aleph_0$. Come vedremo esistono insiemi numerici \tit{infiniti} (al pari di $\N$) i cui elementi non possono essere messi in corrispondenza biunivoca con gli elementi di $\N$ e per questo motivo vengono detti \tbi{non} \tit{numerabili}. La cardinalità di questi insiemi verrà espressa con un simbolo \tit{differente} da 
 $\aleph_0\,$.  
 
-Segue dalle definizioni che la \tit{cardinalità} del prodotto di 2 insiemi \tbi{finiti} è il numero intero che si ottiene come prodotto delle rispettive cardinalità. 
+Vale evidentemente per il prodotto di $2$ insiemi \tit{finiti} qualsiasi il risultato dell'esempio precedentemente illustrato:\\ 
+\quotes{La \tit{cardinalità} del prodotto di 2 insiemi \tbi{finiti} è uguale al prodotto delle rispettive cardinalità.}\\
 
+ 
+Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}), che \tit{operano} quindi su 2 numeri in $\N$ per produrre come risultato un terzo elemento di $\N$. In particolare, ogni intero positivo diverso da $0$ può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto\footnote{La nostra esposizione assume la conoscenza di molte nozioni trattate nella scuola dell'obbligo. Per apprezzare il livello di dettaglio proprio di una esposizione rigorosamente assiomatica dell'aritmetica degli interi e della teoria degli insiemi si rimanda ai seguenti link di Wikipedia:\\
+\href{https://it.wikipedia.org/wiki/Assiomi_di_Peano}{\tbf{Assiomi di Peano}};\\
+\href{https://it.wikipedia.org/wiki/Teoria_degli_insiemi_di_Zermelo-Fraenkel}{\tbf{Teoria degli insiemi di Zermelo-Fraenkel}}.}.
 
-Alcuni insiemi possono essere definiti accettando come \tbi{assioma} l'esistenza di uno o più elementi e la possibilità di ottenere elementi dello stesso insieme come risultato di \tbi{operazioni} con uno o più operandi. Ad esempio, in $\N$ sono definite le operazioni di \tit{somma} e \tit{moltiplicazione}, entrambe con 2 operandi (\tbi{binarie}), che \tit{operano} quindi su 2 numeri in $\N$ per produrre come risultato un terzo elemento di $\N$. In particolare, ogni intero positivo diverso da $0$ può essere ottenuto come risultato della somma del numero \quotes{$1$} e di un numero precedentemente ottenuto. Le \quotes{\tit{operazoni}} definite su un insieme sono un caso particolare del più fondamentale concetto di \tbi{funzione}, che ora ci apprestiamo a trattare e di cui avremo bisogno come termine di paragone per illuminare il concetto di \tit{operazione}.
+Le \quotes{\tit{operazoni}} definite su un insieme sono un caso particolare del più fondamentale concetto di \tbi{funzione}, che ora ci apprestiamo a trattare e di cui avremo bisogno per illuminare il concetto di \tit{operazione}.
 
 \section{Funzioni}
-%Dati due insiemi \tbf{A} e \tbf{B}, non necessariamente distinti\footnote{Ammettiamo dunque la possibilità che \tbf{A} e \tbf{B}  denotino il medesimo insieme.} e \tit{diversi} dall'insieme vuoto ($\bm{A} \neq \emptyset\,; \bm{B} \neq \emptyset $) l'espressione $$f \,:\; \bm{A} \rightarrow \bm{B}$$
+Dati due insiemi \tbf{A} e \tbf{B}, non necessariamente distinti\footnote{Ammettiamo dunque la possibilità che \tbf{A} e \tbf{B}  denotino il medesimo insieme.} e \tit{diversi} dall'insieme vuoto 
+($\bm{A} \neq \emptyset\,; \bm{B} \neq \emptyset $) 
+l'espressione $$f \,:\, {\bm{A}} \rightarrow {\bm{B}}$$
 afferma l'esistenza della \tit{funzione} di \tbi{nome} \tit{f}, cioè di una \tbi{regola} che a ciascun elemento $x \in \bm{A}$ fa corrispondere un unico elemento $y \in \bm{B}$. L'insieme $\bm{A}$ si dice \tbi{dominio} della funzione, mentre l'insieme $\bm{B}$ si dice \tbi{codominio}. L'esistenza di questa relazione tra $x \in \bm{A}$ ed $y \in \bm{B}$ si esprime con l'equazione
 $$y = f(x)\,.$$
 
 Quello di \tit{funzione} è il più importante tra i concetti fondativi della matematica. Se in questo primo capitolo siamo partiti dagli \tit{insiemi} è perché essi giocano un ruolo essenziale nella definizione appena data di \tit{funzione}.
 Passiamo ora a considerare alcune \tbi{proprietà} che permettono di caratterizzare alcune funzioni rispetto ad altre. 
-In particolare, una funzione $f \,:\; {\bm{A}} \rightarrow {\bm{B}}$ si dice 
+In particolare, una funzione $f \,:\, {\bm{A}} \rightarrow {\bm{B}}$ si dice 
 \begin{itemize}[itemsep=-2pt]
 \item \tbi{Iniettiva} se, dati $x_1 \in \bm{A}, x_2 \in \bm{A},$ con $x_1 \neq x_2$, allora $f(x_1) \neq f(x_2)$;   
 \item \tbi{Surgettiva} se, $\forall y \in \bm{B}\quad \exists x \in \bm{A} \mid f(x) = y$.   
@@ -171,17 +177,46 @@ $\bm{X} \subset \bm{A}$. Ciò si esprime anche dicendo che:\\
 
 Se $\bm{A}$ e $\bm{B}$ sono insiemi \tbi{finiti}, dalla condizione che $f$ sia \tit{iniettiva} \tbi{e} \tit{surgettiva} segue necessariamente che gli insiemi $\bm{X}$ e $\bm{Y}$ abbiano lo stesso numero di elementi, poiché ogni elemento di $\bm{Y}$ è \tit{immagine} di un unico elemento di $\bm{X}$ ed ogni elemento di $\bm{X}$ è \tit{contro-immagine} di un unico elemento di $\bm{Y}$.  
 
-In questo caso $f$ stabilisce una \tbi{corrispondenza biunivoca} tra l'insieme $\bm{A}$ (dominio) e l'insieme $\bm{B}$ (codominio). Dall'esistenza della funzione $f \,:\; {\bm{A}} \rightarrow {\bm{B}}$ segue allora necessariamente l'esistenza della funzione \tbi{inversa} $f^{-1}$, che ad ogni elemento $y \in {\bm{B}}$ fa corrispondere la controimmagine $x \in {\bm{A}}$ mediante la $f$. Proponiamo una possibile definizione \tit{formale} della funzione inversa: 
+In questo caso $f$ stabilisce una \tbi{corrispondenza biunivoca} tra l'insieme $\bm{A}$ (dominio) e l'insieme $\bm{B}$ (codominio). Dall'esistenza della funzione $$f \,:\, {\bm{A}} \rightarrow {\bm{B}}$$ segue allora necessariamente l'esistenza della funzione \tbi{inversa} $f^{-1}$, che ad ogni elemento $y \in {\bm{B}}$ fa corrispondere la controimmagine $x \in {\bm{A}}$ mediante la $f$. Proponiamo una possibile definizione \tit{formale} della funzione inversa: 
 
-$$f^{-1} \,:\; {\bm{B}} \rightarrow {\bm{A}} \mid \{ f^{-1}(\bar{y}) = \bar{x} \mid \{f(\bar{x}) = \bar{y}\} \}$$
+$$f^{-1} \,:\, {\bm{B}} \rightarrow {\bm{A}} \mid \{ f^{-1}(\bar{y}) = \bar{x} \mid \{f(\bar{x}) = \bar{y}\} \}$$
 
-A parole: $f^{-1}(\bar{y})$ è la \tit{contro-immagine}, mediante la $f$, di $\bar{y} \in {\bm{B}}$. La contro-immagine mediante $f$ di ogni elemento $\bar{y} \in {\bm{B}}$ \tbi{esiste} poiché $f$ è surgettiva, ed è \tbi{unica}, poiché $f$ è \tbi{iniettiva}.        
+A parole: $f^{-1}(\bar{y})$ è la \tit{contro-immagine}, mediante la $f$, di $\bar{y} \in {\bm{B}}$. La contro-immagine mediante $f$ di ogni elemento $\bar{y} \in {\bm{B}}$ \tbi{esiste} poiché $f$ è surgettiva, ed è \tbi{unica}, poiché $f$ è \tbi{iniettiva}.    
+
+\subsection{Composizione di funzioni}
+Date che siano due \tit{funzioni}: 
+\begin{align*}
+f &: \bm{A} \rightarrow \bm{B}\,, \\
+g &: \bm{B} \rightarrow \bm{C}\,,
+\end{align*}
+
+definiamo \tbi{composizione} $(g \circ f)$ di $g$ ed $f$ la \tit{funzione}
+$$ (g \circ f) : \bm{A} \rightarrow \bm{C} \mid (g \circ f)(x) \overset{\text{def}}{=} g(f(x)) \quad \forall x \in \bm{A}\,.$$ 
+
+L'unica condizione per l'esistenza della funzione $g \circ f$ è che il \tbi{codominio} della funzione $f$ sia un \tbi{sottoinsieme} del \tbi{dominio} della funzione $g$. 
+Consideriamo ora un insieme $\bm{S}$ e, collegato ad esso, l'insieme di tutte le funzioni $f: {\bm{S}} \rightarrow {\bm{S}}$ che siano allo stesso tempo \tbi{iniettive} e \tbi{surgettive}. Questo insieme viene detto il \quotes{\tbi{simmetrico} di $\bm{S}$} e indicato come ${\bm{Sym}}({\bm{S}})$.  
+
+E' chiaro che tutte le funzioni appartenenti all'insieme ${\bm{Sym}}({\bm{S}})$ possono essere \tit{composte} tra loro senza limiti e che il risultato di qualunque composizione sarà ancora un elemento di ${\bm{Sym}}({\bm{S}})$. Sinteticamente: ${\bm{Sym}}({\bm{S}})$ \tbi{è chiuso} rispetto alla \tbi{composizione} dei suoi elementi. 
+
+Il motivo di questa digressione sull'insieme simmetrico è che esso ci offre l'esempio più chiaro di un insieme in cui una \tit{operazione binaria} (\quotes{$\circ$}) possiede, come vedremo, la cosiddetta proprietà \tbi{associativa}.  
+
+Consideriamo infatti 3 elementi $f, g, h$ (funzioni) dell'insieme  $Sym(S)$ ed i possibili modi di ridurle ad una unica funzione $h \circ g \circ f : {\bm{S}} \rightarrow {\bm{S}}$ mediante l'\tit{operazione} \quotes{$\circ$} di composizione. Le espressioni $h \circ (g \circ f)$, e $(h \circ g) \circ f$, non presentano problemi di interpretazione, perché le parentesi \quotes{(...)} specificano l'ordine con cui viene applicata per due volte la composizione di funzioni.   
+L'espressione $h \circ g \circ f$ senza parentesi potrebbe invece sembrare ambigua ma non lo è : infatti è immediato verificare\footnote{$h \circ (g \circ f) (x) = h(g(f(x)) = (h \circ g)\circ f\,(x)\,.$ } 
+che le due espressioni alternative conducono alla medesima funzione.
+   
 
 \section{Operazioni in un insieme}
 Dati che siano $2$ elementi di un medesimo insieme $\bm{A}$, che chiameremo \tbi{operandi}, questi possono essere \tit{combinati} per ottenere un terzo elemento (il \tbi{risultato}) appartenente al medesimo insieme. Questo tipo di combinazione prende il nome di \tbf{operazione} \tbi{binaria} (dal numero degli operandi) e si qualifica come \tbi{interna} per il fatto che anche il risultato appartiene al medesimo insieme.
-La \tbi{somma} e il \tbi{prodotto} di 2 numeri, definite nell'insieme $\N$ degli interi ed in tutti gli insiemi \quotes{\tit{numerici}} che studieremo più avanti ($\Z$, $\Q$, $\R$, $\C$) sono l'esempio più comune di tali operazioni.    
 
-Avendo già introdotto il concetto di \tit{insieme prodotto} si può tentare di ricondurre la definizione di queste operazioni al concetto più generale di \tit{funzione}. Sembra tuttavia preferibile \quotes{interpretare} l'espressione di una generica operazione binaria in modo che il valore del primo operando venga incorporato nella definizione di una funzione $f_{+x} : \N \rightarrow \N$: 
+La \tbi{somma} e il \tbi{prodotto} di 2 numeri, definite nell'insieme $\N$ degli interi ma anche in tutti gli insiemi \quotes{\tit{numerici}} che studieremo in seguito ($\Z$, $\Q$, $\R$, $\C$) costituiscono l'esempio più familiare di tali operazioni.     
+
+
+
+
+%>>>>>>>>>>>>>>>>>>>>>>>>>>>   RIPRENDE IL TESTO GIA' SCRITTO IN PRECEDENZA
+Avendo già introdotto il concetto di \tit{insieme prodotto} si può tentare di ricondurre la definizione di queste operazioni al concetto più generale di \tit{funzione}. 
+
+Sembra tuttavia preferibile \quotes{interpretare} l'espressione di una generica operazione binaria in modo che il valore del primo operando venga incorporato nella definizione di una funzione $f_{+x} : \N \rightarrow \N$: 
 $$x + y \overset{\text{def}}{=} f_{+x}(y)$$ 
 
 Come vedremo vi sono insiemi in cui ha senso prendere in considerazione \tit{operazioni} che coinvolgono più di $2$ elementi di un  determinato insieme. Ad esempio, dati che siano $3$ vettori dello spazio tridimensionale $\R^{3}$ (vedi Capitolo \tbi{???}) si definisce il cosiddetto \tbi{prodotto vettoriale misto}\footnote{Il fatto che per denotare il prodotto vettoriale misto intervengano $2$ simboli diversi tra i $3$ operandi non deve confonderci: si tratta di $1$ \tit{operazione} che coinvolge $3$ operandi. La notazione con $2$ simboli aiuta a ricordare che il secondo e il terzo vettore ($\bm{b}$ e $\bm{c}$) vengono combinati nell'operazione \quotes{$\times$} (\tit{prodotto vettoriale}) mentre il risultato di questa operazione binaria viene poi combinato con il primo vettore ($\bm{a}$) nell'operazione 
